@@ -64,3 +64,4 @@ Chỉ thêm dòng bằng `>>`: `- **YYYY-MM-DD** – <việc>. <kết quả ki�
 - **2026-11-24** – Bước 14: tab ngủ, khôi phục tab lười, trang tab crash, log thời gian khởi động. check + test xanh; thử app dev: tab lười hiện mờ đúng. Chưa thử ngủ thật / crash thật.
 - **2026-11-24** – Bước 15: gợi ý ô địa chỉ + tìm kiếm khi gõ chữ + chọn công cụ tìm kiếm, ghim tab, kéo đổi chỗ tab, Cmd+K. check + test 143/143 xanh; app dev mở không lỗi; chưa thử tay dropdown (không gõ phím giả được trên máy này).
 - **2026-11-24** – Bước 16: chặn quảng cáo / tracker (toàn cục + theo trang), Sec-GPC, trang lỗi chứng chỉ / mạng, tab ẩn danh (không phải cửa sổ ẩn danh – tabs.js một cửa sổ). check + test xanh; thử app thật: trang lỗi badssl + tab ẩn danh OK. Chưa làm: chính tả, Picture-in-Picture.
+- **2026-12-03** – Logo mới từ logo-hub (mark gốc + quả địa cầu ở giữa + huy hiệu đỏ hồng): build/icon.png, icon.icns, icon.ico; phát hành 3.2.0.
